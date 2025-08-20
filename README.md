@@ -9,10 +9,16 @@ Projeto desenvolvido em **Java (NetBeans IDE)** com foco em **cadastro e gerenci
 - Listagem completa de produtos ativos
 - Controle de estoque e categorias
 
-## 🎯 Objetivo
-Este projeto foi criado como prática de **programação estruturada e orientada a objetos em Java**, explorando conceitos como classes, funções, validações e boas práticas de organização de código.
-
 ## 🛠️ Tecnologias utilizadas
-- Java (JDK)
-- NetBeans IDE
-- Git/GitHub
+- **Java (JDK)**
+- **NetBeans IDE**
+- **SQL** para integração com o banco de dados
+- **Git / GitHub**
+
+## 🎯 Objetivo
+Praticar **programação estruturada e orientada a objetos em Java**, aplicando boas práticas de código, versionamento com Git e integração com banco de dados.
+
+## ⚡ Como rodar
+1. Clonar o repositório:  
+```bash
+git clone https://github.com/robertagalardao/Farmacia.git
